@@ -1,0 +1,139 @@
+﻿Method,X_variable,y_variable,Correlation,Abs_Correlation,Direction,P_value,Significance,Strength
+Pearson,debsity,Disease severity grading index,0.25615286623478795,0.25615286623478795,正相关,1.1503368656767728e-14,***,弱相关
+Pearson,Variety,Disease severity grading index,-0.21002330867478683,0.21002330867478683,负相关,3.0674767249983836e-10,***,弱相关
+Pearson,Grain fertilizer (K/per acre),Disease severity grading index,-0.19453329935526859,0.19453329935526859,负相关,5.829636880382429e-09,***,很弱/几乎无相关
+Pearson,Grain fertilizer (N/per acre),Disease severity grading index,-0.18266482993270652,0.18266482993270652,负相关,4.7587588250063704e-08,***,很弱/几乎无相关
+Pearson,Base fertilizer (K2O per acre),Disease severity grading index,0.17324727467756942,0.17324727467756942,正相关,2.2896649029490624e-07,***,很弱/几乎无相关
+Pearson,Eh,Disease severity grading index,-0.1707844583875061,0.1707844583875061,负相关,3.4059517352862133e-07,***,很弱/几乎无相关
+Pearson,Base fertilizer (P2O5/acre),Disease severity grading index,0.166616310118103,0.166616310118103,正相关,6.584745658195922e-07,***,很弱/几乎无相关
+Pearson,Promoting Flowering and Prolonging Flowering Fertilizer (N/per acre),Disease severity grading index,-0.16534046373219957,0.16534046373219957,负相关,8.031096791261546e-07,***,很弱/几乎无相关
+Pearson,Base fertilizer (N/acre),Disease severity grading index,0.15450158171185965,0.15450158171185965,正相关,4.084414643108585e-06,***,很弱/几乎无相关
+Pearson,Promoting Flowering and Prolonging Flowering Fertilizer (K/per acre),Disease severity grading index,0.15407591793676542,0.15407591793676542,正相关,4.344265317729275e-06,***,很弱/几乎无相关
+Pearson,Promoting Flowering and Prolonging Flowering Fertilizer (P/per acre),Disease severity grading index,0.10405404127176525,0.10405404127176525,正相关,0.0019847268599800572,**,很弱/几乎无相关
+Pearson,Foliar fertilizer (N per acre),Disease severity grading index,0.10308208163749785,0.10308208163749785,正相关,0.002187891766748915,**,很弱/几乎无相关
+Pearson,Foliar fertilizer (P2O5 per acre),Disease severity grading index,0.09685863750419337,0.09685863750419337,正相关,0.004006998895802366,**,很弱/几乎无相关
+Pearson,Foliar fertilizer (K2O per acre),Disease severity grading index,0.09685863750419337,0.09685863750419337,正相关,0.004006998895802366,**,很弱/几乎无相关
+Pearson,K2O,Disease severity grading index,0.0918441249196186,0.0918441249196186,正相关,0.006372311343307969,**,很弱/几乎无相关
+Pearson,NO3-,Disease severity grading index,0.07422279186641295,0.07422279186641295,正相关,0.02759715269854789,*,很弱/几乎无相关
+Pearson,NH4+,Disease severity grading index,0.06697873579294505,0.06697873579294505,正相关,0.04687270884134095,*,很弱/几乎无相关
+Pearson,TN,Disease severity grading index,0.04889562840206833,0.04889562840206833,正相关,0.14702797527699846,,很弱/几乎无相关
+Pearson,OM,Disease severity grading index,-0.042228129818557475,0.042228129818557475,负相关,0.21050451760285027,,很弱/几乎无相关
+Pearson,Grain fertilizer (P/per acre),Disease severity grading index,0.034949353764681994,0.034949353764681994,正相关,0.30010976146047086,,很弱/几乎无相关
+Pearson,P2O5,Disease severity grading index,-0.029963294229712605,0.029963294229712605,负相关,0.3743812278758057,,很弱/几乎无相关
+Pearson,pH,Disease severity grading index,0.029611479196499188,0.029611479196499188,正相关,0.3800185958063556,,很弱/几乎无相关
+Pearson,TP,Disease severity grading index,-0.006853691196993116,0.006853691196993116,负相关,0.8390237422502108,,很弱/几乎无相关
+Pearson,P2O5,Infected,0.22988666450278297,0.22988666450278297,正相关,4.9700002253325486e-12,***,弱相关
+Pearson,Promoting Flowering and Prolonging Flowering Fertilizer (N/per acre),Infected,0.2106557581267226,0.2106557581267226,正相关,2.706459161042053e-10,***,弱相关
+Pearson,TN,Infected,-0.14412652620454922,0.14412652620454922,负相关,1.752627110328865e-05,***,很弱/几乎无相关
+Pearson,OM,Infected,0.13176166288687383,0.13176166288687383,正相关,8.764819020577933e-05,***,很弱/几乎无相关
+Pearson,pH,Infected,0.12870615098474208,0.12870615098474208,正相关,0.00012776391531408655,***,很弱/几乎无相关
+Pearson,Promoting Flowering and Prolonging Flowering Fertilizer (P/per acre),Infected,-0.12057622075717767,0.12057622075717767,负相关,0.00033461536256056937,***,很弱/几乎无相关
+Pearson,Promoting Flowering and Prolonging Flowering Fertilizer (K/per acre),Infected,-0.11808015774187873,0.11808015774187873,负相关,0.00044452904799834915,***,很弱/几乎无相关
+Pearson,Foliar fertilizer (P2O5 per acre),Infected,0.10002141828015801,0.10002141828015801,正相关,0.002958272404968901,**,很弱/几乎无相关
+Pearson,Foliar fertilizer (K2O per acre),Infected,0.10002141828015801,0.10002141828015801,正相关,0.002958272404968901,**,很弱/几乎无相关
+Pearson,Base fertilizer (K2O per acre),Infected,-0.07472293712910033,0.07472293712910033,负相关,0.026564930062620236,*,很弱/几乎无相关
+Pearson,Eh,Infected,-0.0719364634652031,0.0719364634652031,负相关,0.03276693611374146,*,很弱/几乎无相关
+Pearson,Base fertilizer (N/acre),Infected,-0.07105247673370874,0.07105247673370874,负相关,0.03497691055367569,*,很弱/几乎无相关
+Pearson,TP,Infected,-0.0650364094233915,0.0650364094233915,负相关,0.05364524823741789,,很弱/几乎无相关
+Pearson,Grain fertilizer (P/per acre),Infected,-0.06327291114105048,0.06327291114105048,负相关,0.060482617726337444,,很弱/几乎无相关
+Pearson,Grain fertilizer (K/per acre),Infected,-0.05585652005032834,0.05585652005032834,负相关,0.09754917367909319,,很弱/几乎无相关
+Pearson,NH4+,Infected,-0.04636511922134737,0.04636511922134737,负相关,0.16913808436331573,,很弱/几乎无相关
+Pearson,Grain fertilizer (N/per acre),Infected,-0.04635477374821074,0.04635477374821074,负相关,0.16923332509776712,,很弱/几乎无相关
+Pearson,debsity,Infected,0.04005806417187345,0.04005806417187345,正相关,0.23492093295676822,,很弱/几乎无相关
+Pearson,Foliar fertilizer (N per acre),Infected,-0.03734156242021064,0.03734156242021064,负相关,0.2682197846341574,,很弱/几乎无相关
+Pearson,Base fertilizer (P2O5/acre),Infected,-0.027962741425406962,0.027962741425406962,负相关,0.40712485906561796,,很弱/几乎无相关
+Pearson,Variety,Infected,-0.02725073437369985,0.02725073437369985,负相关,0.4191779455245338,,很弱/几乎无相关
+Pearson,K2O,Infected,0.011647244336533129,0.011647244336533129,正相关,0.7299212832974284,,很弱/几乎无相关
+Pearson,NO3-,Infected,0.0001584482925547024,0.0001584482925547024,正相关,0.9962528856252851,,很弱/几乎无相关
+Pearson,Eh,The incidence rate of tillering(%),-0.20877443953442243,0.20877443953442243,负相关,3.92337993608144e-10,***,弱相关
+Pearson,Promoting Flowering and Prolonging Flowering Fertilizer (P/per acre),The incidence rate of tillering(%),-0.20056389830185564,0.20056389830185564,负相关,1.904601319937878e-09,***,弱相关
+Pearson,Promoting Flowering and Prolonging Flowering Fertilizer (K/per acre),The incidence rate of tillering(%),-0.17967863178680113,0.17967863178680113,负相关,7.902474721224239e-08,***,很弱/几乎无相关
+Pearson,Foliar fertilizer (P2O5 per acre),The incidence rate of tillering(%),0.1750821221978637,0.1750821221978637,正相关,1.6969952713978944e-07,***,很弱/几乎无相关
+Pearson,Foliar fertilizer (K2O per acre),The incidence rate of tillering(%),0.1750821221978637,0.1750821221978637,正相关,1.6969952713978944e-07,***,很弱/几乎无相关
+Pearson,Base fertilizer (P2O5/acre),The incidence rate of tillering(%),0.1715940954338171,0.1715940954338171,正相关,2.9909714375883594e-07,***,很弱/几乎无相关
+Pearson,P2O5,The incidence rate of tillering(%),0.15884488564276525,0.15884488564276525,正相关,2.1562760912040106e-06,***,很弱/几乎无相关
+Pearson,OM,The incidence rate of tillering(%),0.1557525570076357,0.1557525570076357,正相关,3.404020613948928e-06,***,很弱/几乎无相关
+Pearson,Grain fertilizer (K/per acre),The incidence rate of tillering(%),-0.15259980391297728,0.15259980391297728,负相关,5.373428239558397e-06,***,很弱/几乎无相关
+Pearson,Base fertilizer (N/acre),The incidence rate of tillering(%),0.1504017957490785,0.1504017957490785,正相关,7.347666678287098e-06,***,很弱/几乎无相关
+Pearson,Promoting Flowering and Prolonging Flowering Fertilizer (N/per acre),The incidence rate of tillering(%),0.14554115932322906,0.14554115932322906,正相关,1.445197717202955e-05,***,很弱/几乎无相关
+Pearson,Grain fertilizer (N/per acre),The incidence rate of tillering(%),-0.14525980646795822,0.14525980646795822,负相关,1.5019270203810854e-05,***,很弱/几乎无相关
+Pearson,TN,The incidence rate of tillering(%),-0.1420961304214167,0.1420961304214167,负相关,2.3043434546016083e-05,***,很弱/几乎无相关
+Pearson,Variety,The incidence rate of tillering(%),-0.1202270313599832,0.1202270313599832,负相关,0.00034829244172735423,***,很弱/几乎无相关
+Pearson,Base fertilizer (K2O per acre),The incidence rate of tillering(%),0.11029083616880501,0.11029083616880501,正相关,0.0010418540032435903,**,很弱/几乎无相关
+Pearson,pH,The incidence rate of tillering(%),0.08949058826002458,0.08949058826002458,正相关,0.007865469396289773,**,很弱/几乎无相关
+Pearson,Grain fertilizer (P/per acre),The incidence rate of tillering(%),-0.07133183179732026,0.07133183179732026,负相关,0.0342651799605955,*,很弱/几乎无相关
+Pearson,TP,The incidence rate of tillering(%),-0.0698583059450798,0.0698583059450798,负相关,0.038163104425453676,*,很弱/几乎无相关
+Pearson,NO3-,The incidence rate of tillering(%),0.06751394446119015,0.06751394446119015,正相关,0.045138026087542416,*,很弱/几乎无相关
+Pearson,debsity,The incidence rate of tillering(%),0.054357742156460484,0.054357742156460484,正相关,0.1068904486988483,,很弱/几乎无相关
+Pearson,Foliar fertilizer (N per acre),The incidence rate of tillering(%),0.053851765653161326,0.053851765653161326,正相关,0.1101991380031279,,很弱/几乎无相关
+Pearson,K2O,The incidence rate of tillering(%),0.036911176302394266,0.036911176302394266,正相关,0.2737787642438883,,很弱/几乎无相关
+Pearson,NH4+,The incidence rate of tillering(%),-0.011807796010442937,0.011807796010442937,负相关,0.7263466475055608,,很弱/几乎无相关
+Spearman,debsity,Disease severity grading index,0.2700169740503854,0.2700169740503854,正相关,3.4883415524564974e-16,***,弱相关
+Spearman,Base fertilizer (K2O per acre),Disease severity grading index,0.23518816652270247,0.23518816652270247,正相关,1.5463712789255227e-12,***,弱相关
+Spearman,Base fertilizer (P2O5/acre),Disease severity grading index,0.22431960189147315,0.22431960189147315,正相关,1.6423525129843706e-11,***,弱相关
+Spearman,Variety,Disease severity grading index,-0.22375991367797743,0.22375991367797743,负相关,1.8488614520219077e-11,***,弱相关
+Spearman,Base fertilizer (N/acre),Disease severity grading index,0.2171256489777754,0.2171256489777754,正相关,7.349181918764532e-11,***,弱相关
+Spearman,Grain fertilizer (K/per acre),Disease severity grading index,-0.21345682292774623,0.21345682292774623,负相关,1.5470254269653405e-10,***,弱相关
+Spearman,TN,Disease severity grading index,-0.20018142937590183,0.20018142937590183,负相关,2.046778038318079e-09,***,弱相关
+Spearman,Grain fertilizer (N/per acre),Disease severity grading index,-0.1853304582750021,0.1853304582750021,负相关,3.004503469984494e-08,***,很弱/几乎无相关
+Spearman,Promoting Flowering and Prolonging Flowering Fertilizer (N/per acre),Disease severity grading index,-0.15429871870660947,0.15429871870660947,负相关,4.206343112994105e-06,***,很弱/几乎无相关
+Spearman,Promoting Flowering and Prolonging Flowering Fertilizer (P/per acre),Disease severity grading index,0.12478722537048463,0.12478722537048463,正相关,0.00020469216169826925,***,很弱/几乎无相关
+Spearman,Promoting Flowering and Prolonging Flowering Fertilizer (K/per acre),Disease severity grading index,0.12478722537048463,0.12478722537048463,正相关,0.00020469216169826925,***,很弱/几乎无相关
+Spearman,Foliar fertilizer (N per acre),Disease severity grading index,0.09809612712038922,0.09809612712038922,正相关,0.003561989095390753,**,很弱/几乎无相关
+Spearman,K2O,Disease severity grading index,0.09467778749676548,0.09467778749676548,正相关,0.004915458268671044,**,很弱/几乎无相关
+Spearman,Foliar fertilizer (P2O5 per acre),Disease severity grading index,0.09441655010777696,0.09441655010777696,正相关,0.005035917777556952,**,很弱/几乎无相关
+Spearman,Foliar fertilizer (K2O per acre),Disease severity grading index,0.09441655010777696,0.09441655010777696,正相关,0.005035917777556952,**,很弱/几乎无相关
+Spearman,OM,Disease severity grading index,-0.08351299971907644,0.08351299971907644,负相关,0.013152374831869183,*,很弱/几乎无相关
+Spearman,Eh,Disease severity grading index,-0.0779379342546715,0.0779379342546715,负相关,0.020691784886869735,*,很弱/几乎无相关
+Spearman,pH,Disease severity grading index,0.04372776038616236,0.04372776038616236,正相关,0.1947380956991998,,很弱/几乎无相关
+Spearman,NH4+,Disease severity grading index,0.03757518756439784,0.03757518756439784,正相关,0.2652348577732842,,很弱/几乎无相关
+Spearman,P2O5,Disease severity grading index,-0.018571423874815526,0.018571423874815526,负相关,0.5819797336903909,,很弱/几乎无相关
+Spearman,NO3-,Disease severity grading index,-0.011527188219021328,0.011527188219021328,负相关,0.7325981358527456,,很弱/几乎无相关
+Spearman,TP,Disease severity grading index,0.0055533893621095825,0.0055533893621095825,正相关,0.8692580674753214,,很弱/几乎无相关
+Spearman,Grain fertilizer (P/per acre),Disease severity grading index,0.000774681759503055,0.000774681759503055,正相关,0.9816812339965966,,很弱/几乎无相关
+Spearman,OM,Infected,0.1989810560848329,0.1989810560848329,正相关,2.5633057928973837e-09,***,很弱/几乎无相关
+Spearman,Base fertilizer (N/acre),Infected,-0.17546825264000085,0.17546825264000085,负相关,1.5926833921510791e-07,***,很弱/几乎无相关
+Spearman,P2O5,Infected,0.1296641371644412,0.1296641371644412,正相关,0.00011362642390871301,***,很弱/几乎无相关
+Spearman,NH4+,Infected,0.11152068213135075,0.11152068213135075,正相关,0.0009139243006853502,***,很弱/几乎无相关
+Spearman,Promoting Flowering and Prolonging Flowering Fertilizer (N/per acre),Infected,0.10556398149693032,0.10556398149693032,正相关,0.0017031704001875844,**,很弱/几乎无相关
+Spearman,pH,Infected,0.08583088233034827,0.08583088233034827,正相关,0.01081285909833046,*,很弱/几乎无相关
+Spearman,Foliar fertilizer (P2O5 per acre),Infected,0.08185104007823082,0.08185104007823082,正相关,0.01509454512336974,*,很弱/几乎无相关
+Spearman,Foliar fertilizer (K2O per acre),Infected,0.08185104007823082,0.08185104007823082,正相关,0.01509454512336974,*,很弱/几乎无相关
+Spearman,Promoting Flowering and Prolonging Flowering Fertilizer (P/per acre),Infected,-0.06641210981410531,0.06641210981410531,负相关,0.0487698979065858,*,很弱/几乎无相关
+Spearman,Promoting Flowering and Prolonging Flowering Fertilizer (K/per acre),Infected,-0.06641210981410531,0.06641210981410531,负相关,0.0487698979065858,*,很弱/几乎无相关
+Spearman,Eh,Infected,-0.056472640840766704,0.056472640840766704,负相关,0.09390324167941119,,很弱/几乎无相关
+Spearman,TP,Infected,-0.04632151768766271,0.04632151768766271,负相关,0.16953975340188548,,很弱/几乎无相关
+Spearman,Grain fertilizer (P/per acre),Infected,0.04587799148885368,0.04587799148885368,正相关,0.1736662889416495,,很弱/几乎无相关
+Spearman,Base fertilizer (K2O per acre),Infected,-0.04563009141292565,0.04563009141292565,负相关,0.17600513288069147,,很弱/几乎无相关
+Spearman,debsity,Infected,0.04442974148682326,0.04442974148682326,正相关,0.18766233985270056,,很弱/几乎无相关
+Spearman,TN,Infected,0.037521197701604544,0.037521197701604544,正相关,0.26592262483869744,,很弱/几乎无相关
+Spearman,Variety,Infected,-0.036878261252857675,0.036878261252857675,负相关,0.27420711610523996,,很弱/几乎无相关
+Spearman,K2O,Infected,-0.030975092611062214,0.030975092611062214,负相关,0.35845831853209265,,很弱/几乎无相关
+Spearman,Foliar fertilizer (N per acre),Infected,0.024202472978657873,0.024202472978657873,正相关,0.47309378557622417,,很弱/几乎无相关
+Spearman,Base fertilizer (P2O5/acre),Infected,-0.020097881926584942,0.020097881926584942,负相关,0.5513413113459186,,很弱/几乎无相关
+Spearman,NO3-,Infected,0.010736240643232857,0.010736240643232857,正相关,0.7503135051681001,,很弱/几乎无相关
+Spearman,Grain fertilizer (N/per acre),Infected,-0.009403449614413577,0.009403449614413577,负相关,0.7804599154185379,,很弱/几乎无相关
+Spearman,Grain fertilizer (K/per acre),Infected,-0.008450316586523307,0.008450316586523307,负相关,0.8022257142473735,,很弱/几乎无相关
+Spearman,Promoting Flowering and Prolonging Flowering Fertilizer (N/per acre),The incidence rate of tillering(%),0.17739632154482543,0.17739632154482543,正相关,1.1578405151046794e-07,***,很弱/几乎无相关
+Spearman,OM,The incidence rate of tillering(%),0.17575020057287732,0.17575020057287732,正相关,1.5204549291621957e-07,***,很弱/几乎无相关
+Spearman,Promoting Flowering and Prolonging Flowering Fertilizer (P/per acre),The incidence rate of tillering(%),-0.1683550033312538,0.1683550033312538,负相关,5.011459197855623e-07,***,很弱/几乎无相关
+Spearman,Promoting Flowering and Prolonging Flowering Fertilizer (K/per acre),The incidence rate of tillering(%),-0.1683550033312538,0.1683550033312538,负相关,5.011459197855623e-07,***,很弱/几乎无相关
+Spearman,Foliar fertilizer (P2O5 per acre),The incidence rate of tillering(%),0.16190898099334888,0.16190898099334888,正相关,1.3597897712514573e-06,***,很弱/几乎无相关
+Spearman,Foliar fertilizer (K2O per acre),The incidence rate of tillering(%),0.16190898099334888,0.16190898099334888,正相关,1.3597897712514573e-06,***,很弱/几乎无相关
+Spearman,Base fertilizer (P2O5/acre),The incidence rate of tillering(%),0.15082508899871408,0.15082508899871408,正相关,6.920320160797847e-06,***,很弱/几乎无相关
+Spearman,Foliar fertilizer (N per acre),The incidence rate of tillering(%),0.14441405088084414,0.14441405088084414,正相关,1.685497487364103e-05,***,很弱/几乎无相关
+Spearman,NH4+,The incidence rate of tillering(%),0.13649282807927265,0.13649282807927265,正相关,4.8111491249361035e-05,***,很弱/几乎无相关
+Spearman,Eh,The incidence rate of tillering(%),-0.11901107287990961,0.11901107287990961,负相关,0.000400100787028709,***,很弱/几乎无相关
+Spearman,Base fertilizer (K2O per acre),The incidence rate of tillering(%),0.10938043424968728,0.10938043424968728,正相关,0.0011469975172276544,**,很弱/几乎无相关
+Spearman,Variety,The incidence rate of tillering(%),-0.10732553705780463,0.10732553705780463,负相关,0.0014212783851623204,**,很弱/几乎无相关
+Spearman,Grain fertilizer (N/per acre),The incidence rate of tillering(%),-0.10639493662574988,0.10639493662574988,负相关,0.001564350598701646,**,很弱/几乎无相关
+Spearman,Grain fertilizer (K/per acre),The incidence rate of tillering(%),-0.09991011280084901,0.09991011280084901,负相关,0.0029904592760333563,**,很弱/几乎无相关
+Spearman,pH,The incidence rate of tillering(%),0.08224501056313763,0.08224501056313763,正相关,0.014612657329315756,*,很弱/几乎无相关
+Spearman,P2O5,The incidence rate of tillering(%),0.059003485725216694,0.059003485725216694,正相关,0.08005636523783766,,很弱/几乎无相关
+Spearman,Base fertilizer (N/acre),The incidence rate of tillering(%),0.049550869548525445,0.049550869548525445,正相关,0.14167935204344786,,很弱/几乎无相关
+Spearman,TP,The incidence rate of tillering(%),-0.04486536189759652,0.04486536189759652,负相关,0.18336774224374522,,很弱/几乎无相关
+Spearman,NO3-,The incidence rate of tillering(%),0.042055958643726396,0.042055958643726396,正相关,0.2123720237910329,,很弱/几乎无相关
+Spearman,debsity,The incidence rate of tillering(%),0.017821549973368295,0.017821549973368295,正相关,0.5973162266950827,,很弱/几乎无相关
+Spearman,TN,The incidence rate of tillering(%),0.009635761108974631,0.009635761108974631,正相关,0.7751800597012886,,很弱/几乎无相关
+Spearman,K2O,The incidence rate of tillering(%),0.008159573965632124,0.008159573965632124,正相关,0.8088965929852858,,很弱/几乎无相关
+Spearman,Grain fertilizer (P/per acre),The incidence rate of tillering(%),0.004605317211309479,0.004605317211309479,正相关,0.8914259949423397,,很弱/几乎无相关
